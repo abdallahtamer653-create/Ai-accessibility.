@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Accessibility</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f2f7ff;
+            color: #222;
+        }
+
+        header {
+            background-color: #24549c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a,
+        button {
+            margin: 5px;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            background-color: white;
+            color: #24549c;
+            cursor: pointer;
+        }
+
+        .home {
+            text-align: center;
+            padding: 70px 20px;
+            background-color: #dcecff;
+        }
+
+        .home h2 {
+            font-size: 40px;
+            color: #24549c;
+        }
+
+        .home p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        section {
+            padding: 50px 8%;
+        }
+
+        h2 {
+            text-align: center;
+            color: #24549c;
+        }
+
+        .about {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .card .emoji {
+            font-size: 50px;
+        }
+
+        .card h3 {
+            color: #24549c;
+        }
+
+        .level {
+            background-color: #e2edff;
+            padding: 6px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        .emergency {
+            text-align: center;
+            background-color: #e8f1ff;
+        }
+
+        footer {
+            background-color: #24549c;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            .home h2 {
+                font-size: 30px;
+            }
+
+            .card {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h1 id="title">AI Accessibility</h1>
+
+        <nav>
+            <a href="#home" id="homeLink">Home</a>
+            <a href="#about" id="aboutLink">About</a>
+            <a href="#signs" id="signsLink">Signs</a>
+            <a href="#emergency" id="emergencyLink">Emergency</a>
+
+            <button onclick="changeLanguage()" id="languageButton">
+                عربي 🇪🇬
+            </button>
+        </nav>
+
+    </header>
+
+
+    <!-- Home -->
+
+    <section class="home" id="home">
+
+        <h2 id="mainTitle">
+            Breaking Barriers, Building Inclusion
+        </h2>
+
+        <p id="mainText">
+            AI can help recognize sign language and
+            translate it into text or speech.
+            This can make communication easier for everyone.
+        </p>
+
+    </section>
+
+
+    <!-- About -->
+
+    <section id="about">
+
+        <h2 id="aboutTitle">
+            Why This Project Is Important
+        </h2>
+
+        <div class="about">
+
+            <p id="aboutText">
+                People with hearing disabilities can face
+                communication problems every day.
+                Sign language is not understood by everyone.
+                AI can help recognize signs and translate them
+                into text or speech.
+            </p>
+
+            <p>
+                This project supports inclusion,
+                independence and easier communication.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Signs -->
+
+    <section id="signs">
+
+        <h2 id="signTitle">
+            Sign Language
+        </h2>
+
+        <div class="cards">
+
+            <!-- Hello -->
+
+            <div class="card">
+
+                <div class="emoji">👋</div>
+
+                <h3>HELLO</h3>
+
+                <p id="hello">
+                    Meaning: A greeting.
+                </p>
+
+                <p>
+                    Emergency Level: 2
+                </p>
+
+                <span class="level">
+                    Medium
+                </span>
+
+            </div>
+
+
+            <!-- Thank You -->
+
+            <div class="card">
+
+                <div class="emoji">🙏</div>
+
+                <h3>THANK YOU</h3>
+
+                <p id="thank">
+                    Meaning: Gratitude.
+                </p>
+
+                <p>
+                    Emergency Level: 2
+                </p>
+
+                <span class="level">
+                    Medium
+                </span>
+
+            </div>
+
+
+            <!-- Sorry -->
+
+            <div class="card">
+
+                <div class="emoji">❤️</div>
+
+                <h3>SORRY</h3>
+
+                <p id="sorry">
+                    Meaning: An apology.
+                </p>
+
+                <p>
+                    Emergency Level: 1
+                </p>
+
+                <span class="level">
+                    Low
+                </span>
+
+            </div>
+
+
+            <!-- Help -->
+
+            <div class="card">
+
+                <div class="emoji">🆘</div>
+
+                <h3>HELP</h3>
+
+                <p id="help">
+                    Meaning: Asking for assistance.
+                </p>
+
+                <p>
+                    Emergency Level: 3
+                </p>
+
+                <span class="level">
+                    High
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Emergency -->
+
+    <section class="emergency" id="emergency">
+
+        <h2 id="emergencyTitle">
+            Emergency
+        </h2>
+
+        <h3>🆘 HELP</h3>
+
+        <p id="emergencyText">
+            The HELP sign is very important in emergencies.
+            Its emergency level is 3 (High).
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>AI Accessibility</p>
+
+        <p>Breaking Barriers, Building Inclusion</p>
+
+        <p>Student: Abdallah Tamer</p>
+
+        <p>Age: 15 | Grade: 9</p>
+
+    </footer>
+
+
+    <script>
+
+        let arabic = false;
+
+        function changeLanguage() {
+
+            if (arabic == false) {
+
+                document.getElementById("title").innerHTML =
+                    "إمكانية الوصول بالذكاء الاصطناعي";
+
+                document.getElementById("homeLink").innerHTML =
+                    "الرئيسية";
+
+                document.getElementById("aboutLink").innerHTML =
+                    "عن المشروع";
+
+                document.getElementById("signsLink").innerHTML =
+                    "الإشارات";
+
+                document.getElementById("emergencyLink").innerHTML =
+                    "الطوارئ";
+
+                document.getElementById("mainTitle").innerHTML =
+                    "كسر الحواجز وبناء الشمول";
+
+                document.getElementById("mainText").innerHTML =
+                    "يمكن للذكاء الاصطناعي التعرف على لغة الإشارة وترجمتها إلى نص أو صوت، مما يجعل التواصل أسهل للجميع.";
+
+                document.getElementById("aboutTitle").innerHTML =
+                    "لماذا هذا المشروع مهم؟";
+
+                document.getElementById("aboutText").innerHTML =
+                    "يمكن للأشخاص الذين يعانون من ضعف السمع مواجهة مشاكل في التواصل كل يوم. لغة الإشارة ليست مفهومة للجميع، ويمكن للذكاء الاصطناعي المساعدة في التعرف على الإشارات وترجمتها.";
+
+                document.getElementById("signTitle").innerHTML =
+                    "لغة الإشارة";
+
+                document.getElementById("hello").innerHTML =
+                    "المعنى: تحية.";
+
+                document.getElementById("thank").innerHTML =
+                    "المعنى: الامتنان.";
+
+                document.getElementById("sorry").innerHTML =
+                    "المعنى: الاعتذار.";
+
+                document.getElementById("help").innerHTML =
+                    "المعنى: طلب المساعدة.";
+
+                document.getElementById("emergencyTitle").innerHTML =
+                    "حالات الطوارئ";
+
+                document.getElementById("emergencyText").innerHTML =
+                    "إشارة HELP مهمة جداً في حالات الطوارئ ومستوى أهميتها 3 (مرتفع).";
+
+                document.getElementById("languageButton").innerHTML =
+                    "English 🇬🇧";
+
+                document.body.style.direction = "rtl";
+
+                arabic = true;
+
+            } else {
+
+                location.reload();
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
